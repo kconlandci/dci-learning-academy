@@ -96,6 +96,15 @@ export const MODULES: readonly DciModule[] = [
     labCount: getLabCount("it-support"),
     available: true,
   },
+  {
+    slug: "comptia-tech-plus",
+    name: "DCI Tech+ Scenarios",
+    shortName: "Tech+",
+    tagline: "CompTIA Tech+ (FC0-U71) Prep",
+    sourceRepo: "",
+    labCount: getLabCount("comptia-tech-plus"),
+    available: false,
+  },
 ];
 
 export function getModule(slug: string): DciModule | undefined {

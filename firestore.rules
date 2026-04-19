@@ -23,7 +23,8 @@ service cloud.firestore {
         'data-analytics',
         'cloud-computing',
         'networking',
-        'it-support'
+        'it-support',
+        'comptia-tech-plus'
       ];
     }
 

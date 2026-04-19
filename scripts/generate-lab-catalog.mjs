@@ -27,6 +27,7 @@ const MODULE_SLUGS = [
   "programming",
   "networking",
   "it-support",
+  "comptia-tech-plus",
 ];
 
 // Keys appear as either `id:` (bareword) or `"id":` (quoted) — same for title.
