@@ -611,7 +611,7 @@ export const LAB_CATALOG: readonly LabCatalogEntry[] = [
   { moduleSlug: "it-support", labId: "ts-server-down", title: "Production Server Unresponsive" },
   { moduleSlug: "it-support", labId: "ts-slow-computer", title: "Systematically Diagnose a Slow PC" },
   { moduleSlug: "it-support", labId: "ts-wireless-interference", title: "Diagnose Wi-Fi Performance Degradation" },
-  { moduleSlug: "comptia-tech-plus", labId: "infra-placeholder-1", title: "Placeholder: Infrastructure Scenario 1" },
   { moduleSlug: "comptia-tech-plus", labId: "infra-placeholder-2", title: "Placeholder: Infrastructure Scenario 2" },
+  { moduleSlug: "comptia-tech-plus", labId: "infra-slow-workstation", title: "Diagnose a Slow Workstation" },
   { moduleSlug: "comptia-tech-plus", labId: "security-placeholder-1", title: "Placeholder: Security Scenario 1" },
 ] as const;

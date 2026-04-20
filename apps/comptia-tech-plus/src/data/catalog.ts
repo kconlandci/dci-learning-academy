@@ -1,11 +1,11 @@
 import type { LabManifest } from "../types/manifest";
 
-import { labManifest as infraPlaceholder1 } from "./labs/infra-placeholder-1";
+import { labManifest as infraSlowWorkstation } from "./labs/infra-slow-workstation";
 import { labManifest as infraPlaceholder2 } from "./labs/infra-placeholder-2";
 import { labManifest as securityPlaceholder1 } from "./labs/security-placeholder-1";
 
 const allLabs: LabManifest[] = [
-  infraPlaceholder1,
+  infraSlowWorkstation,
   infraPlaceholder2,
   securityPlaceholder1,
 ];
