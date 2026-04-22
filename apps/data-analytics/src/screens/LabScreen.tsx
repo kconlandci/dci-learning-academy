@@ -12,6 +12,7 @@ import ErrorBoundary from "../components/ErrorBoundary";
 import { useAppReview } from "../hooks/useAppReview";
 import { trackLabStarted, trackLabCompleted, trackHintUsed } from "../hooks/useAnalytics";
 import { ArrowRight, Lock, PartyPopper } from "lucide-react";
+import { BetaBanner } from "@dci/shared";
 
 export default function LabScreen() {
   const { labId } = useParams<{ labId: string }>();
@@ -186,17 +187,20 @@ export default function LabScreen() {
   };
 
   return (
-    <ErrorBoundary>
-      <LabEngine
-        manifest={manifest}
-        renderer={Renderer}
-        onExit={() => navigate("/")}
-        onLabComplete={handleLabComplete}
-        onHintUsed={handleHintUsed}
-        onRetry={handleRetry}
-        renderAfterResults={renderUpNext}
-      />
-    </ErrorBoundary>
+    <>
+      <BetaBanner moduleSlug="data-analytics" />
+      <ErrorBoundary>
+        <LabEngine
+          manifest={manifest}
+          renderer={Renderer}
+          onExit={() => navigate("/")}
+          onLabComplete={handleLabComplete}
+          onHintUsed={handleHintUsed}
+          onRetry={handleRetry}
+          renderAfterResults={renderUpNext}
+        />
+      </ErrorBoundary>
+    </>
   );
 }
 

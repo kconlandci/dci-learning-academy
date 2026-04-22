@@ -26,6 +26,12 @@ export interface DciModule {
   readonly labCount: number;
   /** True once the module has been rebranded and wired into the portal. */
   available: boolean;
+  /**
+   * Beta / revision status. When set, the module shell renders a subtle
+   * banner on HomeScreen and LabScreen so students know the content is in
+   * flux. Absent = no banner.
+   */
+  betaStatus?: "under-revision";
 }
 
 const LAB_COUNT_BY_SLUG: ReadonlyMap<string, number> = (() => {
@@ -68,6 +74,7 @@ export const MODULES: readonly DciModule[] = [
     sourceRepo: "DataForge",
     labCount: getLabCount("data-analytics"),
     available: true,
+    betaStatus: "under-revision",
   },
   {
     slug: "programming",
@@ -77,6 +84,7 @@ export const MODULES: readonly DciModule[] = [
     sourceRepo: "CodeForge",
     labCount: getLabCount("programming"),
     available: true,
+    betaStatus: "under-revision",
   },
   {
     slug: "networking",

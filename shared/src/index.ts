@@ -32,5 +32,8 @@ export {
 // Module registry
 export { MODULES, getModule, type DciModule } from "./modules";
 
+// UI components
+export { BetaBanner } from "./ui/BetaBanner";
+
 // Lab catalog (generated from each app's lab manifests at build time).
 export { LAB_CATALOG, type LabCatalogEntry } from "./generated/labCatalog";

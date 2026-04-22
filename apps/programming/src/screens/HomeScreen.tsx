@@ -15,6 +15,7 @@ import {
   Workflow,
   Zap,
 } from "lucide-react";
+import { BetaBanner } from "@dci/shared";
 import { useAuth } from "../contexts/AuthContext";
 import { labCatalog } from "../data/catalog";
 import { learningPaths } from "../data/paths";
@@ -64,7 +65,9 @@ export default function HomeScreen() {
   const activePath = useActivePath(progress.labs);
 
   return (
-    <div className="min-h-screen bg-white p-4 pb-24">
+    <>
+      <BetaBanner moduleSlug="programming" />
+      <div className="min-h-screen bg-white p-4 pb-24">
         <div className="max-w-lg mx-auto pt-6">
           <div className="flex items-center gap-3 mb-4">
             <a href={import.meta.env.BASE_URL.replace(/\/programming\/?$/, "/") || "/"} className="flex items-center gap-3 no-underline text-inherit">
@@ -220,6 +223,7 @@ export default function HomeScreen() {
           </section>
         </div>
       </div>
+    </>
   );
 }
 

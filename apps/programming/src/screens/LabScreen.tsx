@@ -1,6 +1,7 @@
 import { useEffect, useRef, useState } from "react";
 import { useNavigate, useParams } from "react-router-dom";
 import { ArrowRight, Lock, PartyPopper } from "lucide-react";
+import { BetaBanner } from "@dci/shared";
 import ErrorBoundary from "../components/ErrorBoundary";
 import { useAuth } from "../contexts/AuthContext";
 import { labCatalog } from "../data/catalog";
@@ -193,16 +194,19 @@ export default function LabScreen() {
   };
 
   return (
-    <ErrorBoundary>
-      <LabEngine
-        manifest={manifest}
-        renderer={Renderer}
-        onExit={() => navigate("/")}
-        onLabComplete={handleLabComplete}
-        onHintUsed={handleHintUsed}
-        onRetry={handleRetry}
-        renderAfterResults={renderUpNext}
-      />
-    </ErrorBoundary>
+    <>
+      <BetaBanner moduleSlug="programming" />
+      <ErrorBoundary>
+        <LabEngine
+          manifest={manifest}
+          renderer={Renderer}
+          onExit={() => navigate("/")}
+          onLabComplete={handleLabComplete}
+          onHintUsed={handleHintUsed}
+          onRetry={handleRetry}
+          renderAfterResults={renderUpNext}
+        />
+      </ErrorBoundary>
+    </>
   );
 }
