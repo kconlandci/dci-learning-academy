@@ -32,7 +32,7 @@ export const learningPaths: LearningPath[] = [
       "Hardware, networking, and storage fundamentals. Target count: 24.",
     targetAudience: "Tech+ candidates building a foundation in IT infrastructure",
     icon: "Server",
-    labIds: ["infra-slow-workstation", "infra-placeholder-2"],
+    labIds: ["infra-slow-workstation", "infra-printer-queue-stuck"],
   },
   {
     id: "applications-software",
